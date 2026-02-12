@@ -1,0 +1,37 @@
+
+.mass-container {
+  min-height: 350px;
+
+  .chosen-form {
+    margin: 30px 0;
+  }
+
+  .selector-label {
+    width: 100%;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .source-selector {
+    width: 100%;
+    border-radius: 6px;
+    height: 40px;
+    margin-bottom: 15px;
+  }
+
+  .user-selector {
+    width: 100%;
+    border-radius: 6px;
+
+    :global .ant-select-selection-item {
+      height: auto;
+      line-height: 2.4;
+    }
+  }
+
+  .chosen-btn {
+        margin-top: 20px;
+        width: 100%;
+        border-radius: 6px;
+      }
+}

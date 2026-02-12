@@ -1,0 +1,222 @@
+.notification-menu {
+  width: 350px;
+  max-height: calc(75dvh);
+  overflow-y: scroll;
+  background-color: var(--colorWhite);
+  box-shadow: 0 5px 10px rgba(50, 50, 50, 0.2) !important;
+
+  @media screen and (max-width: 550px) {
+    width: 100%;
+  }
+
+  .ant-menu-title-content {
+    color: var(--colorGray);
+  }
+
+  .ant-menu-item-group-title a {
+    float: right;
+  }
+
+  .ant-menu-item {
+    height: 75px;
+    overflow: hidden;
+    border-bottom: 0.5px solid #ccc;
+
+    .ant-card-meta-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .ant-menu-item:last-child {
+    border-bottom: none;
+  }
+
+  .notification-item {
+    padding: 5px;
+    display: flex;
+    flex-flow: nowrap;
+    gap: 6px;
+
+    .notification-item-list {
+      line-height: 18px;
+
+      .message {
+        white-space: normal;
+        line-height: 20px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        -moz-line-clamp: 2;
+        -moz-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-word;
+
+        // Standard line-clamp with vendor prefixes
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        -moz-box-orient: vertical;
+        -moz-line-clamp: 2;
+        -ms-box-orient: vertical;
+        -ms-line-clamp: 2;
+        box-orient: vertical;
+        line-clamp: 2;
+        font-weight: 500;
+      }
+
+      .time {
+        line-height: 20px;
+      }
+    }
+
+    .notification-docw {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: var(--colorSecondary);
+      right: 0;
+      border-radius: 50%;
+      top: 25px;
+    }
+
+  }
+
+  .notification-unread {
+    background-color: rgba(206, 206, 206, 0.24);
+  }
+
+  .notification-read {
+    background-color: rgba(206, 206, 206, 0.082);
+    color: rgba(20, 20, 20, 0.336);
+  }
+}
+
+.btn-dismiss-read-all {
+  padding: 5px;
+  border-color: white;
+  color: var(--colorSecondary) !important;
+  margin-right: 5px;
+}
+
+.title-notifcation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.icon-dimiss {
+  width: 20px;
+  height: 25px;
+}
+
+.icon-dismiss {
+  position: absolute;
+  bottom: 180%;
+  margin-left: 4.9in;
+  font-size: 25px !important;
+}
+
+.notification-page {
+  width: 5.7in;
+  max-height: calc(75dvh);
+  overflow-y: scroll;
+  background-color: var(--colorWhite) !important;
+  color: var(--colorBlack);
+
+  .notification-unread {
+    background-color: rgba(206, 206, 206, 0.24);
+  }
+
+  .notification-read {
+    background-color: rgba(206, 206, 206, 0.082);
+    color: rgba(20, 20, 20, 0.336);
+  }
+
+  .ant-menu-item-group-title a {
+    float: right;
+  }
+
+  :global .ant-menu-item {
+    height: 75px !important;
+    overflow: hidden;
+
+    .ant-card-meta-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .ant-menu-item:last-child {
+    border-bottom: none;
+  }
+
+  .notification-item {
+    display: flex;
+    gap: 10px;
+    padding: 5px 20px 5px 5px;
+    position: relative;
+
+    .notification-item-list {
+      line-height: 18px;
+
+      .message {
+        white-space: normal;
+        line-height: 20px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        -moz-line-clamp: 2;
+        -moz-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-word;
+
+        // Standard line-clamp with vendor prefixes
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        -moz-box-orient: vertical;
+        -moz-line-clamp: 2;
+        -ms-box-orient: vertical;
+        -ms-line-clamp: 2;
+        box-orient: vertical;
+        line-clamp: 2;
+        font-weight: 600;
+      }
+
+      .time {
+        line-height: 20px;
+      }
+    }
+
+    .unread {
+      height: 10px;
+      width: 10px;
+      border-radius: 50%;
+      background-color: var(--colorRed);
+      position: absolute;
+      right: 5px;
+      top: 5px;
+    }
+  }
+}
+
+.notification-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+.btn-dismiss-all {
+  margin: 0;
+  padding: 5px 10px;
+  font-size: 14px;
+}

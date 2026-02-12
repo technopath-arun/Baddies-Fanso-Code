@@ -1,0 +1,66 @@
+:root {
+  --colorPrimaryLight: #ff0066;
+  --colorPrimary: #ff0066;
+  --colorSecondary: #ff0066;
+  --colorOrange: #ffa75c;
+  --colorLight: #ccf1ff;
+  --colorInfo: #1ea2f1;
+  --colorSuccess: #4ec52a;
+  --colorProcessing: #00a2ae;
+  --colorError: #f04134;
+  --colorWhite: #fff;
+  --colorBlack: #333;
+  --colorDarkGrey: #666;
+  --colorGrey: #929292;
+  --colorGray: #ccc;
+  --colorLightGrey: #ddd;
+  --colorLightBlue: #eeeeee;
+
+  // New Design Tokens
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+  --color-border: hsl(0, 0%, 18%);
+  --color-pink-hot: hsl(318, 100%, 75%);
+  --color-pink-light: hsl(318, 100%, 85%);
+  --color-secondary-token: hsl(0, 0%, 8%); // Renamed to avoid conflict with existing colorSecondary
+  --color-input-bg: hsl(0, 0%, 10%);
+  --color-muted-foreground: hsl(0, 0%, 55%);
+}
+
+[data-theme='dark'] {
+  --colorOrange: #ac7346;
+  --colorInfo: #17527d;
+  --colorSuccess: #2d6223;
+  --colorProcessing: #0a525f;
+  --colorLight: #333333;
+  --colorWhite: #000000;
+  --colorBlack: #ffffff;
+  --colorLightGrey: #1a1a1a;
+  --colorLightBlue: #000000;
+  --colorDarkGrey: #888888;
+  --colorGray: #484848;
+
+  // Ensure these stay consistent in dark mode (as the design is dark-first)
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: hsl(0, 0%, 96.9%);
+  }
+
+  100% {
+    background-color: hsl(0, 0%, 80%);
+  }
+}
+
+@keyframes scaling {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.8);
+  }
+}

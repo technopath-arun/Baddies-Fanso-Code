@@ -1,0 +1,126 @@
+.message-compose-form {
+  box-sizing: border-box;
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  padding: 15px;
+  width: 100%;
+  max-height: 70%;
+  overflow: auto;
+  background-color: var(--colorWhite);
+  border-top: 1px solid #d9d9d9;
+  z-index: 1;
+
+  .audio-player {
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .top-btn-groups {
+    margin-bottom: 12px;
+
+    .btn-groups-item {
+      border: none;
+      margin-right: 25px;
+      background-color: transparent;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+
+      svg {
+        margin-right: 5px;
+        font-size: 14px;
+      }
+
+      &.preview-btn {
+        color: #3F8CFF;
+
+        .btn-groups-upload {
+          font-size: 13px;
+          color: #3F8CFF;
+        }
+      }
+
+      &.sale-btn {
+        color: #3AC176;
+      }
+
+      &.active {
+        color: var(--colorPrimary);
+
+        .ant-upload {
+          color: var(--colorPrimary);
+        }
+      }
+    }
+  }
+
+  .compose-text-area {
+    height: 68px;
+  }
+
+  .bottom-btn-groups {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+
+    .grp-left {
+      .btn-group-items {
+        border: none;
+        height: 43px;
+        line-height: 43px;
+        width: 43px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        border-radius: 50%;
+        margin-right: 2px;
+
+        &.active {
+          background-color: var(--colorPrimary);
+          color: var(--colorWhite);
+        }
+
+        svg {
+          font-size: 20px;
+        }
+      }
+    }
+
+    .grp-right {
+      .primary-btn {
+        margin-left: 10px !important;
+      }
+
+      @media (max-width: 550px) {
+        .primary-btn {
+          margin-left: 0;
+        }
+
+        .secondary-btn {
+          display: none;
+        }
+      }
+    }
+  }
+
+  // @media (max-width: 550px) {
+  //   position: fixed;
+  //   border-top: none;
+  //   padding: 5px;
+  // }
+}
+
+.message-price-modal {
+  :global .ant-modal-body {
+    @media screen and (max-width: 550px) {
+      padding: 5px;
+    }
+  }
+}

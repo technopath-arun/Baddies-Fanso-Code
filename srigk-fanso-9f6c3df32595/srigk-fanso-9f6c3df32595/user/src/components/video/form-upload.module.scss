@@ -1,0 +1,81 @@
+.video-form {
+  padding: 10px;
+  width: 600px;
+  max-width: calc(100% - 20px);
+  background-color: var(--colorLightBlue);
+  margin: 20px auto;
+
+  :global {
+
+    .ant-form-item .ant-form-item-extra,
+    .ant-form-item .ant-form-item-explain {
+      color: var(--colorBlack);
+    }
+
+    .ant-row .ant-col {
+      padding: 5px 5px 0 5px;
+    }
+  }
+
+  .button-form {
+    :global .ant-btn {
+      margin: 10px 10px 10px 0;
+    }
+  }
+
+}
+
+.upload-bl {
+  position: relative;
+  background-color: var(--colorLightBlue);
+  color: var(--colorBlack);
+  border-radius: 3px;
+
+  .remove-btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+
+}
+
+.avatar-uploader {
+  &-wrapper {
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    border: 2px dashed var(--colorPrimaryLight);
+    border-radius: 50%;
+    background-color: var(--colorLightBlue);
+  }
+
+  &-icon {
+
+    svg {
+      color: var(--colorGray);
+      transform: scale(1.8);
+    }
+  }
+
+  &-btn {
+    position: absolute;
+    right: -5%;
+    bottom: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background-color: var(--colorPrimary);
+    border-radius: 50%;
+
+    svg {
+      color: var(--colorWhite);
+      transform: scale(1.3);
+    }
+  }
+}

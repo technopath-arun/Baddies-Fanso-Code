@@ -1,0 +1,17 @@
+
+.price-message-form {
+  .form-lb {
+    font-size: 16px;
+  }
+
+  .btn-grps {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 5px;
+
+    .ant-btn {
+      margin-left: 10px;
+    }
+  }
+}

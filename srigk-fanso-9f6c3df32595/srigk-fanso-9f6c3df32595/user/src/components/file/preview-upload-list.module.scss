@@ -1,0 +1,107 @@
+.f-upload-list {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+  padding: 0 5px;
+  margin-top: 16px;
+
+  .f-upload-item {
+    position: relative;
+    background-color: #f9f9f9;
+    background-position: center;
+    background-size: cover;
+    height: 180px;
+    width: 120px;
+
+    .f-remove {
+      position: absolute;
+      right: 2px;
+      top: 2px;
+    }
+
+    .f-upload-thumb {
+      height: 100%;
+      width: 100%;
+      border-radius: 4px;
+      overflow: hidden;
+
+      * {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      .ant-image {
+        height: 100%;
+
+        img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+
+      .f-thumb-vid {
+        position: relative;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--colorWhite);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        cursor: pointer;
+
+        &:hover {
+          background-color: var(--colorLightGrey);
+        }
+
+        .anticon {
+          color: var(--colorPrimaryLight);
+          font-size: 22px;
+        }
+      }
+    }
+
+    .f-upload-name {
+      text-overflow: ellipsis;
+      overflow: hidden;
+      white-space: nowrap;
+      width: 100%;
+    }
+
+    .f-upload-size {
+      font-size: 8px;
+    }
+  }
+
+  .add-more {
+    display: flex;
+    width: 120px;
+    height: 180px;
+    align-self: center;
+    justify-content: center;
+    background-color: var(--colorLightGrey);
+    border-radius: 5px;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    cursor: pointer;
+
+    .open-modal {
+      height: 100%;
+      width: 100%;
+      background-color: var(--colorLightGrey);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+  }
+}

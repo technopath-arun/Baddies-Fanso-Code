@@ -1,0 +1,123 @@
+.message-list {
+  width: 100%;
+  height: 100%;
+  position: relative;
+
+  .mess-recipient {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--colorGray);
+    padding: 5px;
+
+    .recipient {
+      text-transform: capitalize;
+      color: var(--colorGrey);
+      cursor: pointer;
+
+      [class~='ant-avatar'] {
+        width: 30px;
+        height: 30px;
+        margin-right: 5px;
+      }
+
+      [class~='anticon'] {
+        color: var(--colorPrimary);
+        font-size: 14px;
+        margin-left: 2px;
+      }
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+
+    .close-btn {
+      background-color: unset;
+      border: none;
+      font-size: 18px;
+      display: none;
+
+      @media all and (max-width: 550px) {
+        display: block;
+        line-height: 10px;
+        color: var(--colorBlack);
+      }
+    }
+  }
+
+  .message-list-container {
+    box-sizing: border-box;
+    padding: 30px 10px 200px;
+    overflow-y: auto;
+    max-height: 75vh;
+    min-height: 50vh;
+
+    .sub-text {
+      text-align: center;
+      color: var(--colorError);
+      padding: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    @media all and (max-width: 550px) {
+      max-height: 96vh;
+
+      .sub-text {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+[data-theme='dark'] .message-list {
+  background-color: var(--darkModeColorBg);
+  color: var(--colorGrey);
+  .mess-recipient {
+    border-color: var(--colorDarkGrey);
+  }
+}
+
+.mass-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+
+  .chosen-form {
+    width: 100%;
+    max-width: 403px;
+    margin-bottom: 150px;
+  }
+
+  .selector-label {
+    width: 100%;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .source-selector {
+    width: 100%;
+    border-radius: 6px;
+    height: 40px;
+  }
+
+  .user-selector {
+    width: 100%;
+    border-radius: 6px;
+
+    :global .ant-select-selection-item {
+      height: auto;
+      line-height: 2.4;
+    }
+  }
+
+  .chosen-btn {
+    margin-top: 20px;
+    width: 100%;
+    border-radius: 6px;
+  }
+}

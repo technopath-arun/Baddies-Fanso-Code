@@ -1,0 +1,55 @@
+:root {
+  --colorPrimaryLight: #ff0066;
+  --colorPrimary: #ff0066;
+  --colorSecondary: #ff0066;
+  --colorOrange: #ffa75c;
+  --colorLight: #ccf1ff;
+  --colorInfo: #1ea2f1;
+  --colorSuccess: #4ec52a;
+  --colorProcessing: #00a2ae;
+  --colorError: #f04134;
+  --colorWhite: #fff;
+  --colorBlack: #333;
+  --colorDarkGrey: #666;
+  --colorGrey: #929292;
+  --colorGray: #ccc;
+  --colorLightGrey: #ddd;
+  --colorLightBlue: #eeeeee;
+  --colorBackground: #fafafa;
+}
+
+[data-theme='dark'] {
+  --colorOrange: #ac7346;
+  --colorLight: #a4b9c9;
+  --colorInfo: #17527d;
+  --colorSuccess: #2d6223;
+  --colorProcessing: #0a525f;
+  --colorLight: #333333;
+  --colorWhite: #000000;
+  --colorBlack: #ffffff;
+  --colorLightGrey: #1a1a1a;
+  --colorLightBlue: #000000;
+  --colorDarkGrey: #888888;
+  --colorGray: #484848;
+  --colorBackground: #000000;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: hsl(0, 0%, 96.9%);
+  }
+
+  100% {
+    background-color: hsl(0, 0%, 80%);
+  }
+}
+
+@keyframes skeleton-loading-darkmode {
+  0% {
+    background-color: hsl(0, 0%, 13%, 1);
+  }
+
+  100% {
+    background-color: hsl(0, 0%, 6%, 1);
+  }
+}

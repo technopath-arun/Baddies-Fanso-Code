@@ -1,0 +1,123 @@
+.vault-grid-items {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 10px;
+}
+
+.item-vault {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: calc(25% - 8px);
+  height: 180px;
+  background-color: var(--colorGray);
+  border-radius: 6px;
+  overflow: hidden;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  .item-vault-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .play-icon {
+    position: absolute;
+    font-size: 24px;
+    color: var(--colorWhite);
+  }
+
+  .item-vault-checkbox {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+  }
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.upload-vault-btn {
+  margin: 15px 0;
+  height: auto;
+  min-height: 40px;
+}
+
+.btn-upload {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  border: 1px dashed var(--colorDarkGrey);
+  border-radius: 12px;
+}
+
+.ant-upload {
+  width: 100%;
+}
+
+.vault-upload {
+  &-footer {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    :global {
+      .ant-btn-text {
+        color: var(--colorBlack);
+        &:hover {
+          color: var(--colorBlack) !important;
+        }
+      }
+      .ant-btn-primary {
+        background: var(--colorPrimary);
+        box-shadow: 0 2px 0 rgba(5, 145, 255, 0.1);
+      }
+    }
+  }
+}
+
+.vault-form {
+  &-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  :global {
+    .ant-upload {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .ant-btn {
+      padding: 0.7em 2em;
+      font-size: 0.9em;
+      font-weight: 600;
+      border-radius: 9px;
+      min-height: 40px;
+      height: auto;
+      border: 0;
+      margin-inline-end: 0;
+    }
+    .anticon-delete {
+      margin-right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 30px !important;
+      width: 30px !important;
+      color: var(--colorBlack) !important;
+      transform: scale(1.3);
+    }
+  }
+}

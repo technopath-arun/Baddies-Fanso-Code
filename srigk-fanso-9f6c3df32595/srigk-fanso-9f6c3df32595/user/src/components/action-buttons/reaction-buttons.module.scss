@@ -1,0 +1,14 @@
+.act-btns {
+  display: inline-flex;
+  gap: 5px;
+
+  :global {
+    .txt {
+      display: none;
+    }
+
+    .show-mobile {
+      display: none;
+    }
+  }
+}
